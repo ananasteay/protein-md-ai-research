@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Conda
+.env
+.venv
+conda-meta/
+
+# MD / GROMACS heavy files
+*.xtc
+*.trr
+*.edr
+*.log
+*.tpr
+*.gro
+*.cpt
+*.top
+\#*\#
+*~
+*.bak
+
+# Results
+results/*
+!results/.gitkeep
+
+# OS
+.DS_Store
+
+# Tutorial reference noise
+references/md-intro-tutorial-main/data/#*
+
+# Large MD tutorial intermediates
+references/md-intro-tutorial-main/data/*.gro
+references/md-intro-tutorial-main/data/*.trr
+references/md-intro-tutorial-main/data/*.edr
+references/md-intro-tutorial-main/data/*.tpr
+references/md-intro-tutorial-main/data/*.log

@@ -1,0 +1,17 @@
+name: md-research
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - gromacs=2025.4=nompi*
+  - mdtraj
+  - mdanalysis
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - nglview
+  - jupyterlab
+  - pip
+  - pip:
+      - -e .

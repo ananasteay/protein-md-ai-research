@@ -1,0 +1,21 @@
+name: bg-research
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pytorch>=2.2
+  - openmm>=8.1
+  - numpy>=1.26
+  - pandas
+  - scikit-learn
+  - mdtraj>=1.10
+  - mdanalysis>=2.7
+  - matplotlib
+  - jupyterlab
+  - ipykernel
+  - nbformat
+  - nbclient
+  - pip
+  - pip:
+      - MDAnalysisTests
+      - -e .

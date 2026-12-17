@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "protein-md"
+version = "0.1.0"
+description = "Protein molecular dynamics, trajectory analysis and Boltzmann generators"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+analysis = ["mdtraj>=1.10", "scikit-learn>=1.3", "matplotlib>=3.8", "pandas>=2.0"]
+bg = ["torch>=2.2", "openmm>=8.1", "matplotlib>=3.8"]
+notebooks = ["protein-md[analysis,bg]", "pandas>=2.0", "jupyterlab", "ipykernel", "nbformat", "nbclient"]
+validation = ["MDAnalysis>=2.7", "MDAnalysisTests>=2.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

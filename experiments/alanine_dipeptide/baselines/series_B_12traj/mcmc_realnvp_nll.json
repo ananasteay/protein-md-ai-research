@@ -1,0 +1,14 @@
+{
+  "acceptance": 0.29352430555555553,
+  "adapted_step_size": 0.199059663270842,
+  "burn_in": 300,
+  "energy_calls": 192064,
+  "ess_cos_phi": 889.5997060983295,
+  "model": "realnvp_nll",
+  "n_chains": 64,
+  "n_steps_after_burn_in": 2700,
+  "note": "chains start from the flow prior, so burn-in is not a convergence guarantee",
+  "tau_cos_phi_steps": 194.2446684901445,
+  "tau_estimate_reliable": false,
+  "wall_s": 41.24212098121643
+}

@@ -1,0 +1,53 @@
+[system]
+name = "factor_xa_1fjs"
+source_pdb = "experiments/factor_xa/input/1fjs.pdb"
+chains = ["A", "L"]
+force_field = "charmm27"
+water_model = "tip3p"
+water_box = "spc216.gro"
+box_type = "dodecahedron"
+box_distance_nm = 1.0
+salt_molar = 0.15
+output_dir = "results/factor_xa/system"
+# Set to true only after the open decisions in docs/factor_xa_preparation.md are resolved.
+approved = false
+
+# Every HETATM residue name in the source PDB needs an explicit rule.
+[system.hetatm]
+CA = "keep"
+CL = "drop"
+GOL = "drop"
+Z34 = "drop"
+HOH = "drop"
+
+# Tautomer per histidine: HSD = H on ND1, HSE = H on NE2, HSP = both (charged).
+[system.histidine]
+"A:57" = "HSD"
+"A:83" = "HSE"
+"A:91" = "HSE"
+"A:145" = "HSE"
+"A:199" = "HSE"
+"L:101" = "HSE"
+
+[run]
+output_dir = "results/factor_xa"
+checkpoint_minutes = 5
+
+[stages.em]
+mdp = "configs/factor_xa/mdp/emin.mdp"
+
+[stages.nvt]
+mdp = "configs/factor_xa/mdp/nvt.mdp"
+after = "em"
+restrain = true
+
+[stages.npt]
+mdp = "configs/factor_xa/mdp/npt.mdp"
+after = "nvt"
+restrain = true
+checkpoint_from = "nvt"
+
+[stages.md]
+mdp = "configs/factor_xa/mdp/md.mdp"
+after = "npt"
+checkpoint_from = "npt"

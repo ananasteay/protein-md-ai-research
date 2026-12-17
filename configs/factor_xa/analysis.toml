@@ -1,0 +1,28 @@
+[input]
+topology = "results/factor_xa/md/md.gro"
+trajectory = "results/factor_xa/md/md.xtc"
+stride = 1
+
+[align]
+selection = "protein and backbone"
+
+[analysis]
+contact_cutoff_nm = 0.45
+hbond_h_a_cutoff_nm = 0.25
+hbond_angle_deg = 120.0
+
+[pocket]
+crystal_pdb = "experiments/factor_xa/input/1fjs.pdb"
+chains = ["A", "L"]
+ligand_resname = "Z34"
+cutoff_nm = 0.5
+
+[selection]
+k = 5
+n_components = 5
+seed = 0
+n_random = 200
+dev_fraction = 0.5
+
+[output]
+dir = "results/factor_xa/analysis"

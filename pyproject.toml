@@ -17,5 +17,8 @@ bg = ["torch>=2.2", "openmm>=8.1", "matplotlib>=3.8"]
 notebooks = ["protein-md[analysis,bg]", "pandas>=2.0", "jupyterlab", "ipykernel", "nbformat", "nbclient"]
 validation = ["MDAnalysis>=2.7", "MDAnalysisTests>=2.7"]
 
+[project.scripts]
+protein-md = "protein_md.cli:main"
+
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -1,0 +1,135 @@
+{
+ "description": "Cached artifacts of the Linux x86-64 CPU run behind the committed notebook outputs (OpenMM 8.6.1, PyTorch 2.10.0). Not stored in Git; see README, section Artifacts.",
+ "bundle": "protein-md-artifacts.tgz",
+ "bundle_sha256": "7701e97f984c3c39cd4800b3948b9b3c67c0b97684de61d3b26c555d5d949438",
+ "files": {
+  "results/alanine_dipeptide/reference/traj_00.json": {
+   "bytes": 151,
+   "sha256": "e40e6dbac13268f3c16c20f4e443e8cabe88d4dd501401ef084442bb1645aad7"
+  },
+  "results/alanine_dipeptide/reference/traj_00.npz": {
+   "bytes": 1089020,
+   "sha256": "cce89639cd00fd67513508bf36ac8f60cdabcea6ec845ffafa3d7e1b0d10699b"
+  },
+  "results/alanine_dipeptide/reference/traj_01.json": {
+   "bytes": 151,
+   "sha256": "035a8ac3eb8d2bf94e54c8da0f55d915c498f93618202de56155ecd889cf5fb7"
+  },
+  "results/alanine_dipeptide/reference/traj_01.npz": {
+   "bytes": 1089020,
+   "sha256": "b572448a19ea293521c51282b4f148b352651511ed72c7cfdeb46b30b98b5a6d"
+  },
+  "results/alanine_dipeptide/reference/traj_02.json": {
+   "bytes": 151,
+   "sha256": "869726c754ffe4a0eb7a4c27fdc07ab3a008ce21c513658927efd7444c734b10"
+  },
+  "results/alanine_dipeptide/reference/traj_02.npz": {
+   "bytes": 1089020,
+   "sha256": "6008dcbe430ce06b8ac75d753e7dad46614e64fa830f497ed081191d4364cde3"
+  },
+  "results/alanine_dipeptide/reference/traj_03.json": {
+   "bytes": 151,
+   "sha256": "3729c900eef96325d3467bb46173b306c79ea73e258774dc2674915cae6fa78a"
+  },
+  "results/alanine_dipeptide/reference/traj_03.npz": {
+   "bytes": 1089020,
+   "sha256": "4c995f17c3556d56a6177a85c8af94716f672a172c830dfa6481d4518ed583e6"
+  },
+  "results/alanine_dipeptide/reference/traj_04.json": {
+   "bytes": 151,
+   "sha256": "315f383767b93d73060d4642184b130164e762422978cbe2a0fe85fdda013046"
+  },
+  "results/alanine_dipeptide/reference/traj_04.npz": {
+   "bytes": 1089020,
+   "sha256": "8c2232e643f5c5e9e6e5aca715afd46f9e21dd7a57123b6dc13eb07b9bfdd09b"
+  },
+  "results/alanine_dipeptide/reference/traj_05.json": {
+   "bytes": 151,
+   "sha256": "04eef04757bf0031a3e05e6f4a8ed146a8d24d9c688b42efc1ae751a1b9e3c7b"
+  },
+  "results/alanine_dipeptide/reference/traj_05.npz": {
+   "bytes": 1089020,
+   "sha256": "88badb6f3d73dd276cdbfe66711ae5431c56c16c675bf292b4cbef7dd4f28b3f"
+  },
+  "results/alanine_dipeptide/reference/traj_06.json": {
+   "bytes": 151,
+   "sha256": "ad0ec87827d5df1ac9e4043ad0a25cc7f47d423d2cf67e831a1720eb8a179b33"
+  },
+  "results/alanine_dipeptide/reference/traj_06.npz": {
+   "bytes": 1089020,
+   "sha256": "f45ac488a61d4a768d040ae6cf1e0f1211825222e0a43841dce4ea43f6edc73d"
+  },
+  "results/alanine_dipeptide/reference/traj_07.json": {
+   "bytes": 151,
+   "sha256": "c17ccba74eaf461e7eab8506a9cb5e392f7e47e2a6fa6865ea89ec090129f7ef"
+  },
+  "results/alanine_dipeptide/reference/traj_07.npz": {
+   "bytes": 1089020,
+   "sha256": "3fcde04879deea7f084cf54ad34e5e1e9165cda0baaabe6e487803a3c9342344"
+  },
+  "results/alanine_dipeptide/reference/traj_08.json": {
+   "bytes": 151,
+   "sha256": "35c091bca2f2408c6d87f1625fb28a451864257902e86141daa055a167a47b3a"
+  },
+  "results/alanine_dipeptide/reference/traj_08.npz": {
+   "bytes": 1089020,
+   "sha256": "2b90833f731956e555168f06ef9ecc320da711a3c9dcf8e391f62801416ee067"
+  },
+  "results/alanine_dipeptide/reference/traj_09.json": {
+   "bytes": 151,
+   "sha256": "260831029b42ff71a663acc8ff7fd993272a6b094fd00280444d26a6c1927141"
+  },
+  "results/alanine_dipeptide/reference/traj_09.npz": {
+   "bytes": 1089020,
+   "sha256": "f31668821e7cbe415b9c084690bbba186ff587bb4d4d256536bb1bff50fce34b"
+  },
+  "results/alanine_dipeptide/reference/traj_10.json": {
+   "bytes": 152,
+   "sha256": "efb63aeda292cdac01c66a629029245c324d43bfb5d60359f4357d4545471a69"
+  },
+  "results/alanine_dipeptide/reference/traj_10.npz": {
+   "bytes": 1089020,
+   "sha256": "b650262f4fe9610aa9f2141dd58d10a5f7bb177c02e6d0508d285ba28666c38e"
+  },
+  "results/alanine_dipeptide/reference/traj_11.json": {
+   "bytes": 152,
+   "sha256": "d1ea55a151f0514729690599f859307708acf52212e3041c1750dcc0ad864371"
+  },
+  "results/alanine_dipeptide/reference/traj_11.npz": {
+   "bytes": 1089020,
+   "sha256": "8a453dc24f8e50a5e972febf78683757f9b6a72e4f64de2208c0dd3cfb06a534"
+  },
+  "results/alanine_dipeptide/reference/traj_12.json": {
+   "bytes": 152,
+   "sha256": "0af6df2ea54dbfd8f42bbc8f691fae50c27a0789e190e518a1a461b62072198d"
+  },
+  "results/alanine_dipeptide/reference/traj_12.npz": {
+   "bytes": 1089020,
+   "sha256": "72b90cde02241425620690f7674f2aba8aa9288d459b89f80eaabd2adc6b856d"
+  },
+  "results/alanine_dipeptide/reference/traj_13.json": {
+   "bytes": 152,
+   "sha256": "6a8aeee01ba338a1c76daca4b13b58be26405a10ae46d3c608f977d23ea4d888"
+  },
+  "results/alanine_dipeptide/reference/traj_13.npz": {
+   "bytes": 1089020,
+   "sha256": "ec22ff8b148f7f63c657fed9506094eb07406a6a89b0dabc336c416a82e7de9d"
+  },
+  "results/notebooks/alanine_dipeptide/train/mixed_kl0.1/final.pt": {
+   "bytes": 7210799,
+   "sha256": "70e51c5feab4a4c221ebe0797650f0918fe16f4e6a7172347c3f8e8e7cd531d0"
+  },
+  "results/notebooks/alanine_dipeptide/train/mixed_kl10.0/final.pt": {
+   "bytes": 7210799,
+   "sha256": "ac30547df63a37425395839eca7be6c69de8d83f92b90dac5f6c119552a1c86b"
+  },
+  "results/notebooks/alanine_dipeptide/train/nll/best.pt": {
+   "bytes": 7210540,
+   "sha256": "acb632a4532988373991e5f16e876ec68915a35b8838ee6aa9ee366905dd637a"
+  },
+  "results/notebooks/alanine_dipeptide/train/notebook_training_summary.json": {
+   "bytes": 21030,
+   "sha256": "606a5f4404ac74fe664bd2d6c88a4d3bcd6604ac4b2b4cdba8613660589da1c9"
+  }
+ }
+}

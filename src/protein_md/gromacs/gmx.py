@@ -26,6 +26,12 @@ class Gmx:
         m = re.search(r"GROMACS version:\s*(\S+)", out)
         return m.group(1) if m else "unknown"
 
+    def top_dir(self) -> Path:
+        if os.environ.get("GMXLIB"):
+            return Path(os.environ["GMXLIB"])
+        out = subprocess.run([self.exe, "--version"], capture_output=True, text=True).stdout
+        return Path(re.search(r"Data prefix:\s*(\S+)", out).group(1)) / "share/gromacs/top"
+
     def run(self, args: list, cwd: Path, log: Path, stdin: str | None = None) -> None:
         cmd = [self.exe, *map(str, args)]
         with open(log, "ab") as fh:

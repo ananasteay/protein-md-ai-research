@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
+from gmx_fixtures import write_validated_system_json
 from protein_md.gromacs import config, stages
 
 EM_LOG = "Steepest Descents converged to Fmax < 1000 in 850 steps\nFinished mdrun on rank 0\n"
@@ -46,6 +47,7 @@ class StageTest(unittest.TestCase):
         (root / "system").mkdir()
         (root / "system" / "topol.top").write_text("top")
         (root / "system" / "solv_ions.gro").write_text("gro")
+        write_validated_system_json(root / "system")
         patcher = mock.patch.object(stages, "record_dir", return_value=root / "records")
         patcher.start()
         self.addCleanup(patcher.stop)
@@ -72,7 +74,7 @@ class StageTest(unittest.TestCase):
 
     def test_next_stage_requires_previous_completion(self):
         with self.assertRaisesRegex(RuntimeError, "must complete"):
-            stages.run_stage(self.cfg, FakeGmx(MD_LOG), "nvt", 4)
+            stages.run_stage(self.cfg, FakeGmx(MD_LOG), "nvt", 4, replica=1)
 
     def test_interrupted_run_resumes_from_checkpoint(self):
         stages.run_stage(self.cfg, FakeGmx(EM_LOG, interrupted=True), "em", 4)
@@ -84,6 +86,7 @@ class StageTest(unittest.TestCase):
     def test_changed_inputs_block_resume_until_restart(self):
         stages.run_stage(self.cfg, FakeGmx(EM_LOG, interrupted=True), "em", 4)
         (self.root / "system" / "topol.top").write_text("changed")
+        write_validated_system_json(self.root / "system")
         with self.assertRaisesRegex(RuntimeError, "inputs changed"):
             stages.run_stage(self.cfg, FakeGmx(EM_LOG), "em", 4)
         self.assertTrue(stages.run_stage(self.cfg, FakeGmx(EM_LOG), "em", 4, restart=True))
@@ -94,12 +97,12 @@ class StageTest(unittest.TestCase):
         em.mkdir(parents=True)
         (em / "complete.json").write_text("{}")
         (em / "em.gro").write_text("gro")
-        args = stages.grompp_args(self.cfg, "nvt", Path("nvt.tpr"))
+        args = stages.grompp_args(self.cfg, "nvt", Path("nvt.tpr"), 1)
         self.assertIn("-r", args)
         self.assertNotIn("-t", args)
-        nvt = stages.stage_dir(self.cfg, "nvt")
+        nvt = stages.stage_dir(self.cfg, "nvt", 1)
         nvt.mkdir(parents=True)
         (nvt / "nvt.gro").write_text("gro")
         (nvt / "nvt.cpt").write_text("cpt")
-        args = stages.grompp_args(self.cfg, "npt", Path("npt.tpr"))
+        args = stages.grompp_args(self.cfg, "npt", Path("npt.tpr"), 1)
         self.assertEqual(args[args.index("-t") + 1], nvt / "nvt.cpt")

@@ -1,0 +1,74 @@
+# Protocol v2: same simulation parameters, seeds and MDPs as protocol.toml (v1); the system is rebuilt with the 8 crystal disulfides.
+# v1 left all cysteines as thiols (see docs/factor_xa_topology_correction.md); its results stay under results/factor_xa.
+[system]
+name = "factor_xa_1fjs_ss"
+source_pdb = "experiments/factor_xa/input/1fjs.pdb"
+chains = ["A", "L"]
+force_field = "charmm27"
+water_model = "tip3p"
+water_box = "spc216.gro"
+box_type = "dodecahedron"
+box_distance_nm = 1.0
+salt_molar = 0.15
+# Seed for genion's random choice of the waters it replaces; recorded in system.json so the build is reproducible.
+genion_seed = 20261217
+# Temperature-coupling groups (default GROMACS index groups); validated against the built system and the MDPs.
+thermostat_groups = ["Protein", "Non-Protein"]
+# pdb2gmx joins S-S pairs only within 10% of the 0.20 nm in specbond.dat and only inside one molecule: 1FJS has 0.229-0.245 nm
+# bonds and one between chains A and L, so the project specbond.dat allows 0.24 nm and the chains are merged (-merge all).
+specbond = "configs/factor_xa/specbond.dat"
+# Radius (A) around a kept ion within which a crystal water counts as ion-shell water for the 'keep_coordinating' rule.
+ion_shell_cutoff_a = 3.0
+output_dir = "results/factor_xa_v2/system"
+# Set to true only after the open decisions in docs/factor_xa_preparation.md are resolved.
+approved = true
+
+# Every HETATM residue name in the source PDB needs an explicit rule: keep, drop, or (HOH only) keep_coordinating.
+[system.hetatm]
+CA = "keep"
+CL = "drop"
+GOL = "drop"
+Z34 = "drop"
+HOH = "keep_coordinating"
+
+# Tautomer per histidine: HSD = H on ND1, HSE = H on NE2, HSP = both (charged).
+[system.histidine]
+"A:57" = "HSD"
+"A:83" = "HSE"
+"A:91" = "HSE"
+"A:145" = "HSD"
+"A:199" = "HSE"
+"L:101" = "HSE"
+
+# One entry per independent replica; replica k uses gen_seeds[k-1] for velocity generation, and a seed derived from it
+# (sha256 of "<gen_seed>:<stage>") for the thermostat noise of each stage. Recorded in replica.json and every run record.
+# All replicas start from the same minimized structure: they sample independent velocities and thermostat noise,
+# not independent starting conformations.
+[replicas]
+gen_seeds = [731905, 262144, 918273]
+
+[run]
+output_dir = "results/factor_xa_v2"
+records_dir = "experiments/factor_xa_v2"
+checkpoint_minutes = 5
+
+[stages.em]
+mdp = "configs/factor_xa/mdp/emin.mdp"
+shared = true  # deterministic, no random inputs: minimized once, reused by every replica
+
+[stages.nvt]
+mdp = "configs/factor_xa/mdp/nvt.mdp"
+after = "em"
+restrain = true
+
+[stages.npt]
+mdp = "configs/factor_xa/mdp/npt.mdp"
+after = "nvt"
+restrain = true
+checkpoint_from = "nvt"
+
+[stages.md]
+mdp = "configs/factor_xa/mdp/md.mdp"
+after = "npt"
+checkpoint_from = "npt"
+production = true  # length set per run with `run md --length-ns`; the MDP value is only a 1 ns placeholder

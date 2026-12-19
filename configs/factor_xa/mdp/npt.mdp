@@ -22,9 +22,9 @@ refcoord_scaling        = com
 
 ; Keep system temperature fluctuating physically correct
 tcoupl                  = V-rescale           ; modified Berendsen thermostat
-tc-grps                 = system   ; coupling groups 
-tau_t                   = 1.0      ; time constant, in ps
-ref_t                   = 300      ; reference temperature, one for each group, in K
+tc-grps                 = Protein Non-Protein ; protein, and solvent plus Ca2+/Na+/Cl- ions
+tau_t                   = 1.0 1.0  ; time constants, in ps, one per group
+ref_t                   = 300 300  ; reference temperature, one per group, in K
 
 ; Settings that make sure we run with parameters in harmony with the selected force-field
 constraints             = h-bonds   ; bonds involving H are constrained

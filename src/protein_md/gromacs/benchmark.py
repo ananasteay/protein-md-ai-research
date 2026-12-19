@@ -4,7 +4,7 @@ import time
 from .. import config
 from .gmx import Gmx
 from ..provenance import git_state, hardware, utc_now, write_json
-from .stages import grompp_args, parse_ns_per_day, record_dir, require_ready, run_dir
+from .stages import grompp_args, parse_ns_per_day, record_dir, rendered_mdp, require_ready, run_dir
 
 
 def best_ntomp(cfg: dict) -> int:
@@ -14,12 +14,14 @@ def best_ntomp(cfg: dict) -> int:
     return json.loads(files[-1].read_text())["best_ntomp"]
 
 
-def run_benchmark(cfg: dict, gmx: Gmx, ntomps: list[int], nsteps: int, stage: str) -> dict:
-    require_ready(cfg, stage)
+def run_benchmark(cfg: dict, gmx: Gmx, ntomps: list[int], nsteps: int, stage: str, replica: int = 1) -> dict:
+    require_ready(cfg, stage, replica)
     work = run_dir(cfg) / "benchmark"
     work.mkdir(parents=True, exist_ok=True)
     tpr = work / "bench.tpr"
-    gmx.run(grompp_args(cfg, stage, tpr), work, work / "grompp.log")
+    mdp_file = work / f"{stage}.mdp"
+    mdp_file.write_text(rendered_mdp(cfg, stage, replica))
+    gmx.run(grompp_args(cfg, stage, tpr, replica, mdp_file), work, work / "grompp.log")
 
     results = []
     for n in ntomps:
@@ -38,7 +40,7 @@ def run_benchmark(cfg: dict, gmx: Gmx, ntomps: list[int], nsteps: int, stage: st
     if not valid:
         raise RuntimeError(f"all benchmark runs failed; see {work}")
     best = max(valid, key=lambda r: r["ns_per_day"])
-    record = {"stage": stage, "nsteps": nsteps, "results": results, "best_ntomp": best["ntomp"],
+    record = {"stage": stage, "replica_used_for_inputs": replica, "nsteps": nsteps, "results": results, "best_ntomp": best["ntomp"],
               "gmx": gmx.version(), "git": git_state(config.ROOT), "hardware": hardware()}
     write_json(record_dir(cfg) / "benchmarks" / f"{utc_now()}.json", record)
     return record

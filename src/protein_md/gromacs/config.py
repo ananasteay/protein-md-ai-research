@@ -16,4 +16,11 @@ def load_protocol(path: Path = DEFAULT_PROTOCOL) -> dict:
                 raise ValueError(f"stage {name!r}: {key} references unknown stage {st[key]!r}")
         if not (config.ROOT / st["mdp"]).is_file():
             raise FileNotFoundError(config.ROOT / st["mdp"])
+    seeds = cfg.get("replicas", {}).get("gen_seeds")
+    if not seeds or len(set(seeds)) != len(seeds) or not all(isinstance(x, int) and 0 < x < 2**31 - 1 for x in seeds):
+        raise ValueError("[replicas].gen_seeds must list distinct integers in (0, 2**31 - 1), one per replica")
+    for name, st in stages.items():
+        prev = st.get("after")
+        if st.get("shared") and prev and not stages[prev].get("shared"):
+            raise ValueError(f"shared stage {name!r} cannot follow per-replica stage {prev!r}")
     return cfg

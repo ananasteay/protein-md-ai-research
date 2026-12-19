@@ -1,0 +1,132 @@
+{
+  "created": "20261217T192844Z",
+  "documents": {
+    "experiments/conformer_selection/confirmatory_protocol.md": "d37bef2cd8c55590048cb1181261dfdce89ccbc3d1608e05eec7af61787c3731",
+    "experiments/conformer_selection/deviations.md": "db6a17488ee9f6473d601f2c3e855eeb654644b5a14af4fb0fe51649baaa3d28"
+  },
+  "environment": {
+    "hardware": {
+      "cpu_count": 2,
+      "machine": "x86_64",
+      "platform": "Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39",
+      "python": "3.13.18"
+    },
+    "packages": {
+      "MDAnalysis": null,
+      "matplotlib": "3.11.2",
+      "mdtraj": "1.11.2",
+      "numpy": "2.5.5",
+      "openmm": "8.6.1",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.10.0",
+      "torch": "2.15.0"
+    }
+  },
+  "git": {
+    "branch": null,
+    "dirty": null,
+    "head": null,
+    "note": "the work tree is uncommitted, so only the file hashes identify the code"
+  },
+  "input_artifacts": {
+    "results/alanine_dipeptide/reference/traj_00.json": "e40e6dbac13268f3c16c20f4e443e8cabe88d4dd501401ef084442bb1645aad7",
+    "results/alanine_dipeptide/reference/traj_00.npz": "cce89639cd00fd67513508bf36ac8f60cdabcea6ec845ffafa3d7e1b0d10699b",
+    "results/alanine_dipeptide/reference/traj_01.json": "035a8ac3eb8d2bf94e54c8da0f55d915c498f93618202de56155ecd889cf5fb7",
+    "results/alanine_dipeptide/reference/traj_01.npz": "b572448a19ea293521c51282b4f148b352651511ed72c7cfdeb46b30b98b5a6d",
+    "results/alanine_dipeptide/reference/traj_02.json": "869726c754ffe4a0eb7a4c27fdc07ab3a008ce21c513658927efd7444c734b10",
+    "results/alanine_dipeptide/reference/traj_02.npz": "6008dcbe430ce06b8ac75d753e7dad46614e64fa830f497ed081191d4364cde3",
+    "results/alanine_dipeptide/reference/traj_03.json": "3729c900eef96325d3467bb46173b306c79ea73e258774dc2674915cae6fa78a",
+    "results/alanine_dipeptide/reference/traj_03.npz": "4c995f17c3556d56a6177a85c8af94716f672a172c830dfa6481d4518ed583e6",
+    "results/alanine_dipeptide/reference/traj_04.json": "315f383767b93d73060d4642184b130164e762422978cbe2a0fe85fdda013046",
+    "results/alanine_dipeptide/reference/traj_04.npz": "8c2232e643f5c5e9e6e5aca715afd46f9e21dd7a57123b6dc13eb07b9bfdd09b",
+    "results/alanine_dipeptide/reference/traj_06.json": "ad0ec87827d5df1ac9e4043ad0a25cc7f47d423d2cf67e831a1720eb8a179b33",
+    "results/alanine_dipeptide/reference/traj_06.npz": "f45ac488a61d4a768d040ae6cf1e0f1211825222e0a43841dce4ea43f6edc73d",
+    "results/alanine_dipeptide/reference/traj_07.json": "c17ccba74eaf461e7eab8506a9cb5e392f7e47e2a6fa6865ea89ec090129f7ef",
+    "results/alanine_dipeptide/reference/traj_07.npz": "3fcde04879deea7f084cf54ad34e5e1e9165cda0baaabe6e487803a3c9342344",
+    "results/alanine_dipeptide/reference/traj_08.json": "35c091bca2f2408c6d87f1625fb28a451864257902e86141daa055a167a47b3a",
+    "results/alanine_dipeptide/reference/traj_08.npz": "2b90833f731956e555168f06ef9ecc320da711a3c9dcf8e391f62801416ee067",
+    "results/alanine_dipeptide/reference/traj_09.json": "260831029b42ff71a663acc8ff7fd993272a6b094fd00280444d26a6c1927141",
+    "results/alanine_dipeptide/reference/traj_09.npz": "f31668821e7cbe415b9c084690bbba186ff587bb4d4d256536bb1bff50fce34b",
+    "results/alanine_dipeptide/reference/traj_10.json": "efb63aeda292cdac01c66a629029245c324d43bfb5d60359f4357d4545471a69",
+    "results/alanine_dipeptide/reference/traj_10.npz": "b650262f4fe9610aa9f2141dd58d10a5f7bb177c02e6d0508d285ba28666c38e",
+    "results/alanine_dipeptide/reference/traj_11.json": "d1ea55a151f0514729690599f859307708acf52212e3041c1750dcc0ad864371",
+    "results/alanine_dipeptide/reference/traj_11.npz": "8a453dc24f8e50a5e972febf78683757f9b6a72e4f64de2208c0dd3cfb06a534",
+    "results/alanine_dipeptide/reference/traj_12.json": "0af6df2ea54dbfd8f42bbc8f691fae50c27a0789e190e518a1a461b62072198d",
+    "results/alanine_dipeptide/reference/traj_12.npz": "72b90cde02241425620690f7674f2aba8aa9288d459b89f80eaabd2adc6b856d",
+    "results/alanine_dipeptide/reference/traj_13.json": "6a8aeee01ba338a1c76daca4b13b58be26405a10ae46d3c608f977d23ea4d888",
+    "results/alanine_dipeptide/reference/traj_13.npz": "ec22ff8b148f7f63c657fed9506094eb07406a6a89b0dabc336c416a82e7de9d"
+  },
+  "protocol": {
+    "path": "configs/conformer_selection/protocol.toml",
+    "sha256": "05ead8b3a8e24b85c9427e1ea7bf3d5dc844ff2877b07cd8eecb2df2d35facec",
+    "status": "frozen"
+  },
+  "reference_config": {
+    "configs/alanine_dipeptide/experiment.toml": "1cb4cc601154e033d7a15ff65055566afaa83e2856f4d8801285b4601dbe8d62"
+  },
+  "seeds": {
+    "bootstrap_seed": 0,
+    "confirmatory_pool_seeds": [
+      810000,
+      810319
+    ],
+    "confirmatory_pool_seeds_sha256": "1b972c8b48f9604012365bd6721556f691c1c8282d759df9db183fcb01c679e8",
+    "confirmatory_seed_base": 810000,
+    "disjoint": true,
+    "flow_seeds_per_pool": 5,
+    "pilot_pool_seeds": [
+      710000,
+      710019
+    ],
+    "pilot_seed_base": 710000,
+    "rule": "pool i draws with default_rng(seed_base + i); flow fit j of a pool seeded s uses 100 * s + j; the bootstrap of every contrast uses default_rng(bootstrap_seed)"
+  },
+  "sources": {
+    "pyproject.toml": "e8b79b071df6699d2d9e788510127872efe5aa17f248300c8a0a140a367b61f6",
+    "src/protein_md/config.py": "2731f6c49e91faa99a32f2c0a3a163a31b0e5e24f68ffccde0aae339feeaa147",
+    "src/protein_md/generative/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/protein_md/generative/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/protein_md/generative/cli.py": "2447df77459ba5b8cde8cb8e88207b534592a42b92b838bd7536146290766bbb",
+    "src/protein_md/generative/config.py": "42a264037c1e6d8a10f5fead963cb8c612f1956e9a9964c372bbe2e4ffd5955d",
+    "src/protein_md/generative/data.py": "2fe41ec7684cfc723c703ae2e473054c921c9e1d13e9ebb2f657cefc59ec6d4e",
+    "src/protein_md/generative/energy.py": "dcbf8d891d2016e4fac1383ab0e36bf0f8140564b6c6ad49ced1b7ef84079610",
+    "src/protein_md/generative/evaluate.py": "81093051159fef04921a8645c9a0d67bfcb9eb422fd50b1969b1f368d357f454",
+    "src/protein_md/generative/flows.py": "166415bed38326ad9818b2545594fa932c89b983c0c4d46a7417199a7fd820e4",
+    "src/protein_md/generative/internal.py": "8659ed98423d824fe85cc0085025e6f0d42ade5be0eebd4d6a54f2684f4b0cf0",
+    "src/protein_md/generative/mcmc.py": "45edf4796f335d220f5250a7d5f51f05ca95c00da85e03d17d366c7bb9d8dd3b",
+    "src/protein_md/generative/model.py": "df83dd43af5f4171dcbc6a78df0b3051c3ca690b1e4ce127dad9c14b1c177e0b",
+    "src/protein_md/generative/plots.py": "769e3a51ff25a6777a2f1cc613afe0a1b9878a26ccde3ba5ca00c880b6ba30c5",
+    "src/protein_md/generative/reference.py": "a5136fde9d144aa493f4bba48383e0fb2b2f6811c2f4ccdd0eae7a13863252ff",
+    "src/protein_md/generative/report.py": "ac0c6f2750fe3f6c0ef5bccb9c2f50a13b9895dc007636b6bfe6e030f3fd4c9c",
+    "src/protein_md/generative/reweighting.py": "d27d566588a909dba3a8ba095de5ad73ff59c2dbe5f173e2d6b0b32d2793cdf3",
+    "src/protein_md/generative/seeds.py": "a6091aac475265598e9c525be9d9395f7eb63cd3884c77963fd94bc4e57372f0",
+    "src/protein_md/generative/stats.py": "c001cd9d68973cee2eede9ebb1549462f3e46e8ba9149f2ee4446618fee2183c",
+    "src/protein_md/generative/systems.py": "11a33e740c3e8a32472eb3900dc10b916817823a8e366132a49bf0de322180dd",
+    "src/protein_md/generative/train.py": "ac7fcb6557a6574740f82738c86b46365a9c29793a5454f285ede078099d77b2",
+    "src/protein_md/provenance.py": "b29e59a927489a9fb8be0aa3e04f942bfef932bdf25cd20496948f2229dad33d",
+    "src/protein_md/selection/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/protein_md/selection/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/protein_md/selection/cli.py": "2d07b3d1dfad3134e2ca034d20ae73b5fdb71ba345a0f0195ceb89b3a502a9a7",
+    "src/protein_md/selection/config.py": "51ac78a537c8c03783114721c17b2a4de78a2e34f76d878371fc06642bd2c17f",
+    "src/protein_md/selection/confirmatory.py": "c660f5034384edeb3db2a9a36e55068aeca006095cadd3c9e5b5c66c15cca3b2",
+    "src/protein_md/selection/density.py": "62d51c1fa69b048bc50717f4185a88e464a88c5e555b3db874118ec37eb32d90",
+    "src/protein_md/selection/design.py": "d20dea82c9c3071424d0ec1a826f0ed968aa3bee54b377c85b1245fb1076adf2",
+    "src/protein_md/selection/features.py": "90c28458ec38a1efedc4af4e6d74242a99de987707f8ccadc1d745a3c32ef238",
+    "src/protein_md/selection/freeze.py": "db2881296e334dd94185e6e9b02a12178617497322845503c31574da87d68e00",
+    "src/protein_md/selection/inference.py": "e6e1ce8b7d54401892af4a9e0922ad14835f90c987706199722b6b42aa1b590f",
+    "src/protein_md/selection/metrics.py": "b2317e6ba4fda073f1b4aa50d26b7b3d235e1ee6cc80dbe69c26d1d8b6bca8d3",
+    "src/protein_md/selection/pilot_report.py": "ed3c47ccc2a6b1fa93b0f5c88c3e873d7c5c398f1a3b6d6d288d17d5be3940f8",
+    "src/protein_md/selection/pool.py": "b551f4813e4fae736aeff0aa56ff7b34d8a065d9571bc663ba392203bfca8ce6",
+    "src/protein_md/selection/selectors.py": "946e992afc8e8340d1fc5eaac683f347d9ed19dd382bdc5d424cb2ec07324db6",
+    "src/protein_md/selection/study.py": "b2202fc21e2cf923b3a5725d3b2148e50644b271783c42667ff6180fd9d34076",
+    "src/protein_md/selection/summary.py": "85e0bef37a6c5c6d0b2cdc3da7591ea0d7430bfc81e66732be4ea7c935246ef2"
+  },
+  "test_trajectory": {
+    "hashed": false,
+    "index": [
+      5
+    ],
+    "note": "excluded from every list above; read only by a separate `final` step, not implemented",
+    "opened": false
+  }
+}

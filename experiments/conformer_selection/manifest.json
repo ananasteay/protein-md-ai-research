@@ -1,0 +1,10 @@
+{
+  "stage": "A",
+  "status": "frozen-run-complete",
+  "protocol": "configs/conformer_selection/protocol.toml",
+  "freeze_record": "experiments/conformer_selection/freeze_record.json",
+  "confirmatory_baseline": "experiments/conformer_selection/confirmatory/",
+  "result": "Stage A positive criterion not met; flow-guided detectably above random (+0.109, 95% CI 0.069 to 0.148), equivalence inconclusive; see notebook 09",
+  "test_trajectory_read": false,
+  "note": "Raw rows are in the git-ignored results/conformer_selection/confirmatory/; their SHA-256 values are in the stored manifest.json."
+}

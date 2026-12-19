@@ -1,0 +1,110 @@
+{
+  "alpha_l_source": {
+    "independent_frame_equivalents": 17.0,
+    "thinning_stride_frames": 71,
+    "visits": [
+      {
+        "length_frames": 1,
+        "start_frame": 1949,
+        "trajectory": 2
+      },
+      {
+        "length_frames": 1204,
+        "start_frame": 2196,
+        "trajectory": 2
+      },
+      {
+        "length_frames": 1,
+        "start_frame": 848,
+        "trajectory": 7
+      }
+    ]
+  },
+  "cells": [
+    {
+      "alpha_l_fraction": 0.02,
+      "features": "F-tor",
+      "n_pools": 320,
+      "role": "primary"
+    },
+    {
+      "alpha_l_fraction": 0.005,
+      "features": "F-tor",
+      "n_pools": 100,
+      "role": "secondary"
+    },
+    {
+      "alpha_l_fraction": 0.01,
+      "features": "F-tor",
+      "n_pools": 100,
+      "role": "secondary"
+    },
+    {
+      "alpha_l_fraction": 0.05,
+      "features": "F-tor",
+      "n_pools": 100,
+      "role": "secondary"
+    },
+    {
+      "alpha_l_fraction": 0.005,
+      "features": "F-dist",
+      "n_pools": 100,
+      "role": "secondary"
+    },
+    {
+      "alpha_l_fraction": 0.01,
+      "features": "F-dist",
+      "n_pools": 100,
+      "role": "secondary"
+    },
+    {
+      "alpha_l_fraction": 0.02,
+      "features": "F-dist",
+      "n_pools": 100,
+      "role": "secondary"
+    },
+    {
+      "alpha_l_fraction": 0.05,
+      "features": "F-dist",
+      "n_pools": 100,
+      "role": "secondary"
+    }
+  ],
+  "finished": "20261217T220320Z",
+  "freeze_record_sha256": "e42d228159ffc7c5d7329dc86df79093a6811291e0f0ef4e7c8e27cd62074512",
+  "git": {
+    "branch": null,
+    "dirty": null,
+    "head": null
+  },
+  "hardware": {
+    "cpu_count": 2,
+    "machine": "x86_64",
+    "platform": "Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39",
+    "python": "3.13.18"
+  },
+  "post_run_mismatches": [],
+  "protocol_sha256": "05ead8b3a8e24b85c9427e1ea7bf3d5dc844ff2877b07cd8eecb2df2d35facec",
+  "rows_sha256": {
+    "rows_F-dist_p0.005.json": "fe1b0930918aa23b869684694705b53d5f9fc143e1024f685ba13a58a6a16c9c",
+    "rows_F-dist_p0.01.json": "3a96a205815a5a3d92ab720f523feab7d85fbb4dbeaa104c357fc80f7175fc73",
+    "rows_F-dist_p0.02.json": "6bfe9e0da834a491ab7254118a5a3baf5bc7e8d0f2fce000f165371c3904ca6d",
+    "rows_F-dist_p0.05.json": "f601c163becf3bd1eec120fac9786005e6d0b813e8f59edcaecebe0dbdb7c382",
+    "rows_F-tor_p0.005.json": "e8d412082fe45e44a52ca0a616d872268de32e0b31897ac815a7351727aad657",
+    "rows_F-tor_p0.01.json": "74e6ec7068c370e720340c34641429506bc7b9135e4ed80608c7de7fbcfca26e",
+    "rows_F-tor_p0.02.json": "21452de1379e0e202b4a6241cefda72384ff793ff0d42df4f79c8c4469ede348",
+    "rows_F-tor_p0.05.json": "4d8ce9603568a71eef420061030b2b01385f4cc5c33a6f435a020df2650a647e"
+  },
+  "seed_set": [
+    810000,
+    810319
+  ],
+  "stage": "A-confirmatory",
+  "test_trajectory_read": false,
+  "thinning_stride_frames": 71,
+  "thread_env": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "wall_seconds_last_invocation": 9265.3
+}

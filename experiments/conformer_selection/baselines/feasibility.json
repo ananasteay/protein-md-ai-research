@@ -1,0 +1,15 @@
+{
+ "job_seconds": {
+  "F-tor@0.02": 15.6,
+  "F-dist@0.02": 22.1,
+  "F-tor@0.005": 15.0
+ },
+ "mean": 17.566666666666666,
+ "workers": 2,
+ "hours": 2.488611111111111,
+ "jobs": 1020,
+ "what": "seconds for one (pool, p, features) job covering k in {3,5,8}, all 8 selectors, 5 flow seeds, one thread; Linux sandbox (2 cores), not the Mac",
+ "platform": "Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39",
+ "measured": "2026-12-17",
+ "flow_cache": "on"
+}

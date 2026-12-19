@@ -1,0 +1,31 @@
+{
+  "features": [
+    "F-tor",
+    "F-dist"
+  ],
+  "finished": "20261217T171700Z",
+  "fractions": [
+    0.02
+  ],
+  "git": {
+    "branch": null,
+    "dirty": null,
+    "head": null
+  },
+  "hardware": {
+    "cpu_count": 2,
+    "machine": "x86_64",
+    "platform": "Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39",
+    "python": "3.13.18"
+  },
+  "n_pools": 20,
+  "protocol_sha256": "fa203340606c757e08d772eeefbf0a0f980b140b6224bdde9bcc4748f0f11ff2",
+  "seed_set": [
+    710000,
+    710019
+  ],
+  "stage": "A-pilot",
+  "test_trajectory_read": false,
+  "thinning_stride_frames": 71,
+  "wall_seconds": 477.9
+}

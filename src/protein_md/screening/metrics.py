@@ -1,7 +1,7 @@
 import numpy as np
 
 
-def _ranks(x: np.ndarray) -> np.ndarray:
+def average_ranks(x: np.ndarray) -> np.ndarray:
     order = np.argsort(x, kind="mergesort")
     ranks = np.empty(len(x))
     sx = x[order]
@@ -19,7 +19,7 @@ def roc_auc(labels: np.ndarray, scores: np.ndarray) -> float:
     n_pos, n_neg = labels.sum(), (~labels).sum()
     if n_pos == 0 or n_neg == 0:
         raise ValueError("need both actives and decoys")
-    r = _ranks(np.asarray(scores, float))
+    r = average_ranks(np.asarray(scores, float))
     return float((r[labels].sum() - n_pos * (n_pos + 1) / 2) / (n_pos * n_neg))
 
 

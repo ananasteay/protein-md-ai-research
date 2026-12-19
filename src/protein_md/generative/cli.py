@@ -55,6 +55,13 @@ def cmd_evaluate(args, cfg) -> int:
     return 0
 
 
+def cmd_seeds(args, cfg) -> int:
+    from . import seeds
+
+    seeds.run(cfg, args.training_seeds, args.eval_seeds, args.n_samples)
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="protein-md bg")
     p.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
@@ -76,6 +83,12 @@ def build_parser() -> argparse.ArgumentParser:
     m = sub.add_parser("mcmc", help="latent-space Metropolis sampling with a trained flow")
     m.add_argument("--model", required=True, help="name as printed by `evaluate`, e.g. realnvp_nll or realnvp_mixed")
     m.set_defaults(func=cmd_mcmc)
+
+    sd = sub.add_parser("seeds", help="independent training seeds of the likelihood-trained flow, ESS at fixed evaluation seeds")
+    sd.add_argument("--training-seeds", type=int, nargs="+", default=[0, 1, 2, 3, 4])
+    sd.add_argument("--eval-seeds", type=int, nargs="+", default=[1, 11, 21])
+    sd.add_argument("--n-samples", type=int)
+    sd.set_defaults(func=cmd_seeds)
 
     sub.add_parser("evaluate", help="sample, reweight, compare with reference MD, write figures and JSON").set_defaults(func=cmd_evaluate)
     return p

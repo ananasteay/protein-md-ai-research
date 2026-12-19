@@ -1,0 +1,59 @@
+# Stage A protocol: controlled rare-state resampling (CRR) on the alanine dipeptide reference.
+# status = "frozen" (2026-12-17): the design below was approved by the user and frozen after the pre-freeze checks. The SHA-256 of this
+# file, of the protocol document, of every source file, of the seeds and of the input trajectories are in
+# experiments/conformer_selection/freeze_record.json; the confirmatory runner refuses to start if any of them has changed.
+# Any later edit is a new protocol version. Rationale, decision rules and limits: experiments/conformer_selection/confirmatory_protocol.md
+status = "frozen"
+reference_config = "configs/alanine_dipeptide/experiment.toml"
+output_dir = "results/conformer_selection"
+
+[pool]
+size = 500                    # real frames per pool
+alpha_l_fractions_pilot = [0.01, 0.05]
+alpha_l_fractions_full = [0.005, 0.01, 0.02, 0.05]
+alpha_l_stride = 1            # alpha_L frames are not thinned (one trajectory carries the basin); see deviations.md
+k_pilot = [5]
+k_full = [3, 5, 8]
+primary = { k = 5, alpha_l_fraction = 0.02 }
+
+[features]
+pilot = ["F-tor"]
+full = ["F-tor", "F-dist"]
+
+[evaluation]
+heldout_split = "dev"         # the test trajectory is read only by `final`, once, after the protocol is frozen
+heldout_stride = 10
+
+[flow]
+n_layers = 6
+hidden = 64
+epochs = 300
+lr = 2e-3
+weight_decay = 1e-5
+batch_size = 256
+
+[pilot]
+n_pools = 20
+flow_seeds = 2
+seed_base = 710000            # pilot-only seed set
+
+[confirmatory]
+# Primary cell: all confirmatory claims rest on it. The consistency k values reuse the same pools and flow fits.
+primary = { features = "F-tor", alpha_l_fraction = 0.02, k = 5, n_pools = 320 }
+consistency_k = [3, 8]
+# Descriptive grid (pool.alpha_l_fractions_full x features.full x pool.k_full): no equivalence claims, no multiplicity family.
+secondary_n_pools = 100
+flow_seeds = 5
+seed_base = 810000            # disjoint from the pilot seeds; pool i uses seed_base + i, flow fit j uses 100 * seed + j
+
+[statistics]
+n_boot = 10000
+bootstrap_seed = 0            # every contrast resamples the same pool indices (default_rng(0)): a joint, paired bootstrap
+alpha = 0.05
+# Confirmatory family, Holm-adjusted over all four (two-sided paired bootstrap p-values, pool = unit of analysis).
+contrasts = [["flow_guided", "pca_kmeans"], ["flow_guided", "gmm"], ["flow_guided", "farthest_point"], ["flow_guided", "random"]]
+# Smallest practically relevant difference in CRR recall (absolute). Rationale: confirmatory_protocol.md section 5.
+equivalence_margin = 0.10
+equivalence_pair = ["flow_guided", "random"]       # equivalence is claimed only for this pair
+non_inferiority_pair = ["flow_guided", "pca_kmeans"]  # part of the positive criterion
+sensitivity_margins = [0.05, 0.15]                  # reported, never used for the decision

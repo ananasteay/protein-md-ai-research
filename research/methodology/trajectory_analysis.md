@@ -1,6 +1,6 @@
 # Trajectory analysis and conformation selection
 
-Entry point: `python -m protein_md analyze run` (config: `configs/factor_xa/analysis.toml`), plus `analyze thermo` for GROMACS energy terms. Code: `src/protein_md/analysis/`.
+Entry point: `python -m protein_md analyze run` (configs: `configs/factor_xa/analysis.toml` for the first run, `analysis_v2.toml` for the corrected system), plus `analyze thermo` for GROMACS energy terms. Code: `src/protein_md/analysis/`.
 
 ## Pipeline
 

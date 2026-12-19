@@ -1,6 +1,6 @@
 # Flow-guided receptor-conformer selection: methodology
 
-Status: **protocol draft, nothing executed.** No selection, docking or Factor Xa result exists. Progress and results are tracked outside the repository; this file fixes the design before any data are analysed.
+Status (2026-12-19): this file fixes the design. Stage A ran under the frozen protocol (`experiments/conformer_selection/confirmatory_protocol.md`) and did not meet its positive criterion. Stage B ran on three 10 ns replicas of the corrected Factor Xa system and did not meet its 10% gate. Stage C (docking) has not been started. Results: `research/report.md`; the text below is the original plan and is not rewritten.
 
 ## 1. Question and claim
 
@@ -58,9 +58,9 @@ The pilot fixes feasibility and variance; it is not evidence.
 
 Allowed after the pilot, once, each logged in `experiments/conformer_selection/deviations.md`: bug fixes; moving the primary `p` if all selectors sit at floor or ceiling; choosing the pool count. Not allowed: changing selectors, hypotheses or the primary metric after seeing selector rankings. The protocol file is frozen by recording its SHA-256 in the run manifest (there is no commit history to anchor it).
 
-## 6. Stage B — Factor Xa (essential, blocked on approval)
+## 6. Stage B — Factor Xa (essential)
 
-Blocked until the protocol decisions on histidine protonation, structural ions and HETATM records are approved by the user. Nothing here may start earlier.
+Started only after the protocol decisions on histidine protonation, structural ions and HETATM records were approved (2026-12-17).
 
 - **MD:** ≥3 independent replicas with different velocity seeds. With fewer, Stage B is exploratory and uses block splits (a weaker design, stated as such). Reference system: 1FJS (X-ray, 1.92 Å, inhibitor ZK-807834 / Z34, CA and CL ions) — an inhibitor-bound crystal, so a crystal-only baseline favours ligands resembling Z34.
 - **Features:** a pocket feature set chosen from structure before looking at any trajectory (S1 around Asp189, S4 aromatic box Tyr99/Phe174/Trp215, 99-loop, catalytic triad), with a sensitivity run dropping each group. Gate: if pocket features vary little beyond thermal noise, Stage B reports that and stops at coverage.
@@ -96,7 +96,7 @@ Blocked until the protocol decisions on histidine protonation, structural ions a
 
 ## 10. Verification log (2026-12-17)
 
-Checked in this session. "Read" means the source's own page or abstract was retrieved; no paper was read in full.
+Checked on 2026-12-17. "Read" means the source's own page or abstract was retrieved; no paper was read in full.
 
 | Item | Result |
 |---|---|

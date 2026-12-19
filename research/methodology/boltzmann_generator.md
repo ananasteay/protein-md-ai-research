@@ -53,5 +53,5 @@ Fourteen independent Langevin trajectories with 4 ns of production each (differe
 - Time step 1 fs with flexible X–H bonds and a Langevin-middle integrator: stretch distributions carry a small discretisation error relative to the exact Boltzmann distribution, and the reference MD, not the exact distribution, is the comparison target.
 - OpenMM CPU platform is single precision; it agrees with the double-precision Reference platform to < 1e-3 kT on sampled configurations (`test_cpu_platform_agrees_with_double_precision_reference`).
 - Implicit solvent and a 22-atom system: nothing here says anything about explicit-solvent or protein-scale sampling.
-- Sandbox results come from a 2-core Linux CPU; wall-clock numbers are not representative of an M2 Pro and no speed-up over MD is claimed.
+- Results come from a 2-core Linux CPU; wall-clock numbers are not representative of an M2 Pro and no speed-up over MD is claimed.
 - Latent MCMC chains start from the flow prior; short chains cannot certify convergence.

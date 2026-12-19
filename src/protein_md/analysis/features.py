@@ -122,6 +122,20 @@ def pocket_residues(crystal: md.Trajectory, ligand_atoms: np.ndarray, protein_re
     return selected
 
 
+def crystal_to_md(crystal: md.Trajectory, md_top: md.Topology, chains: list[str] | None = None) -> dict[int, int]:
+    """Crystal protein residue index -> residue index in the simulated protein, matched by order and checked by name."""
+    top = crystal.topology
+    selected = [c for c in top.chains if c.chain_id in chains] if chains else list(top.chains)
+    order = [r.index for c in selected for r in c.residues if r.is_protein]
+    simulated = [r.index for r in md_top.residues if r.is_protein]
+    if len(simulated) != len(order):
+        raise ValueError(f"protein residue count differs: crystal {len(order)} vs trajectory {len(simulated)}")
+    for k, (a, b) in enumerate(zip(order, simulated)):
+        if top.residue(a).name != md_top.residue(b).name:
+            raise ValueError(f"residue {k} mismatch: {top.residue(a).name} vs {md_top.residue(b).name}")
+    return dict(zip(order, simulated))
+
+
 def pocket_features(traj: md.Trajectory, residues: np.ndarray) -> np.ndarray:
     """Local features on pocket residues: C-alpha pair distances, closest-heavy-atom pair distances (nm) and the
     C-alpha radius of gyration."""

@@ -1,6 +1,7 @@
+# {replica:02d} is filled from --replica (default 1).
 [input]
-topology = "results/factor_xa/md/md.gro"
-trajectory = "results/factor_xa/md/md.xtc"
+topology = "results/factor_xa/replicas/r{replica:02d}/md/md.gro"
+trajectory = "results/factor_xa/replicas/r{replica:02d}/md/md.xtc"
 stride = 1
 
 [align]
@@ -25,4 +26,13 @@ n_random = 200
 dev_fraction = 0.5
 
 [output]
-dir = "results/factor_xa/analysis"
+dir = "results/factor_xa/analysis/r{replica:02d}"
+
+# Ca2+ coordination stability (analysis ca-site). Ligand atoms are resolved against the first frame by proximity
+# to the ion, so chain-A and chain-L residues with the same number cannot be confused.
+[ca_site]
+ion_resname = "CA"
+ligands = ["ASP:70:OD2", "ASN:72:O", "GLN:75:O", "GLU:77:OE2", "GLU:80:OE2"]
+shell_cutoff_nm = 0.30
+resolve_cutoff_nm = 0.30
+lost_ligand_nm = 0.35

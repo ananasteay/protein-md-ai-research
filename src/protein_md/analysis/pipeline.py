@@ -23,13 +23,8 @@ def crystal_pocket(cfg: dict, md_top: md.Topology) -> np.ndarray:
     if len(ligand) == 0:
         raise ValueError(f"ligand {p['ligand_resname']} not found in {p['crystal_pdb']}")
     local = F.pocket_residues(crystal, ligand, order, p["cutoff_nm"])
-    md_res = [r.index for r in md_top.residues if r.is_protein]
-    if len(md_res) != len(order):
-        raise ValueError(f"protein residue count differs: crystal {len(order)} vs trajectory {len(md_res)}")
-    for k, (a, b) in enumerate(zip(order, md_res)):
-        if top.residue(a).name != md_top.residue(b).name:
-            raise ValueError(f"residue {k} mismatch: {top.residue(a).name} vs {md_top.residue(b).name}")
-    return np.array([md_res[k] for k in local])
+    mapping = F.crystal_to_md(crystal, md_top, p.get("chains"))
+    return np.array([mapping[order[k]] for k in local])
 
 
 def run(cfg: dict) -> dict:

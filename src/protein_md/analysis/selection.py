@@ -39,12 +39,17 @@ def random_representatives(n_frames: int, k: int, seed: int) -> np.ndarray:
     return np.random.default_rng(seed).choice(n_frames, size=k, replace=False)
 
 
-def coverage_rmsd(evaluation: md.Trajectory, representatives: md.Trajectory, atom_indices: np.ndarray) -> float:
-    """Mean over evaluation frames of the RMSD (nm) to the closest representative structure."""
+def nearest_rmsd(evaluation: md.Trajectory, representatives: md.Trajectory, atom_indices: np.ndarray) -> np.ndarray:
+    """Per evaluation frame, the RMSD (nm) to the closest representative structure."""
     best = np.full(evaluation.n_frames, np.inf)
     for r in range(representatives.n_frames):
         best = np.minimum(best, md.rmsd(evaluation, representatives, frame=r, atom_indices=atom_indices))
-    return float(best.mean())
+    return best
+
+
+def coverage_rmsd(evaluation: md.Trajectory, representatives: md.Trajectory, atom_indices: np.ndarray) -> float:
+    """Mean over evaluation frames of the RMSD (nm) to the closest representative structure."""
+    return float(nearest_rmsd(evaluation, representatives, atom_indices).mean())
 
 
 def stability(embedded: np.ndarray, k: int, seeds: list[int]) -> float:

@@ -1,0 +1,18 @@
+# Stage B settings (research/methodology/conformer_selection.md, section 6). Written before any pocket feature was
+# computed from the production trajectories. Residue numbers are 1FJS chain A (PDB) numbers.
+[groups]
+S1 = [189, 190, 191, 192, 213, 214, 216, 226, 228]
+S4 = [99, 174, 215]
+loop99 = [96, 97, 98, 100]
+triad = [57, 102, 195]
+
+[selection]
+k = [3, 5, 8]
+n_components = 5
+n_seeds = 10          # seeds for the stochastic selectors; each held-out fold is scored once per seed
+n_random = 200        # random-k draws per fold
+
+# Descriptive gate, fixed before analysis: selection claims are made only if the best selector lowers the mean
+# held-out pocket RMSD by at least this fraction relative to the median random draw at the same k.
+[gate]
+min_relative_gain = 0.10

@@ -17,8 +17,10 @@ def read_xvg(path: Path) -> tuple[list[str], np.ndarray]:
 
 
 def extract(gmx: Gmx, edr: Path, terms: list[str], out: Path) -> Path:
-    gmx.run(["energy", "-f", str(edr), "-o", str(out)], cwd=out.parent, log=out.with_suffix(".log"),
-            stdin="\n".join(terms) + "\n0\n")
+    # gmx runs with cwd = the output folder, so relative paths would be resolved a second time from there
+    edr, out = Path(edr).resolve(), Path(out).resolve()
+    out.parent.mkdir(parents=True, exist_ok=True)
+    gmx.run(["energy", "-f", edr, "-o", out], cwd=out.parent, log=out.with_suffix(".log"), stdin="\n".join(terms) + "\n0\n")
     return out
 
 

@@ -2,15 +2,28 @@
   "current": {
     "approved": false,
     "protocol": "configs/factor_xa/protocol.toml",
-    "status": "prepared, not run"
+    "replicas": {
+      "gen_seeds": [
+        731905,
+        262144,
+        918273
+      ],
+      "layout": "results/factor_xa/replicas/rNN"
+    },
+    "scientific_decisions": {
+      "histidine": "A57 HSD, A83 HSE, A91 HSE, A145 HSD, A199 HSE, L101 HSE",
+      "sodium": "no crystallographic Na+; 36 genion Na+; site occupancy uncontrolled",
+      "water": "HOH A612 retained (keep_coordinating, 3.0 A)"
+    },
+    "status": "configuration final pending native validation (2026-12-17): retained Ca2+ shell water, HSD at A145, Protein/Non-Protein thermostat, 3 replicas; not approved, not run"
   },
   "experiment": "factor_xa_md",
   "inputs": {
     "configs/factor_xa/mdp/emin.mdp": "c0cd08a98b090151644e136a1494b0a6cd0351dd637dfe53baee71b1faef92b7",
     "configs/factor_xa/mdp/ions.mdp": "58efd61d3c4a82f6faad12a93745140ee9c4b8cbb072589c4da1cd0a71763d6e",
-    "configs/factor_xa/mdp/md.mdp": "4769727b56469a52d59be3d89d3adf35520bbd491aa777c2c12145a358a0e79d",
-    "configs/factor_xa/mdp/npt.mdp": "1835fbe84bd47845d676fe8bacf0032656ce2fcf19835c031a95197e103acd34",
-    "configs/factor_xa/mdp/nvt.mdp": "2b908714eb0aee61ada29f70dbd29c5167e3841e425e20f416718ff2858be371",
+    "configs/factor_xa/mdp/md.mdp": "0e58d69e74816912600779bb578e9a890045d9bee548f3f2169d8a8b014e9ffe",
+    "configs/factor_xa/mdp/npt.mdp": "21115c958254baa062743460d4ba1ac92ea495620d433a6d6520d46a45d03268",
+    "configs/factor_xa/mdp/nvt.mdp": "c8173be168494fe3c160635ebcbcffbc1d529260d7d4d107c3f55812962679df",
     "experiments/factor_xa/input/1fjs.pdb": "2e9b2c96d67394f76977aec339913d755f7919f7f73eb6125c0bfe2be8b34049"
   },
   "legacy_run": {
@@ -20,6 +33,7 @@
     "status": "superseded: system definition changed (Ca2+ retained), equilibration must restart from minimization",
     "system": "CHARMM27/TIP3P, protein only: all HETATM removed (Ca2+, Cl-, glycerol, waters, inhibitor Z34), 39600 atoms"
   },
+  "protocol_digest": "b5674f1ca6dcb41144824fad1f87f71e8a28f4f612b4880e072928b2c7fa6274",
   "schema": 1,
   "target": "1FJS, human coagulation Factor Xa, X-ray 1.92 A"
 }

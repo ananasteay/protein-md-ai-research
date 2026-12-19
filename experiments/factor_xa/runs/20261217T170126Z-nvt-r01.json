@@ -1,0 +1,45 @@
+{
+  "checkpoint_sha256_at_start": null,
+  "git": {
+    "branch": "dev",
+    "dirty": true,
+    "head": "52c3c7b598c2dd2ba3adcadd061621de3df8886e"
+  },
+  "gmx": "2025.4-conda_forge",
+  "hardware": {
+    "cpu_count": 10,
+    "hw.memsize": "17179869184",
+    "hw.perflevel0.physicalcpu": "6",
+    "hw.perflevel1.physicalcpu": "4",
+    "machdep.cpu.brand_string": "Apple M2 Pro",
+    "machine": "arm64",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.11.11"
+  },
+  "inputs": {
+    "coords": "df8574873db8e8cdc9f458e7f533c58419d048e99e2381e092ffb0a0315c4631",
+    "mdp": "c8173be168494fe3c160635ebcbcffbc1d529260d7d4d107c3f55812962679df",
+    "restraint_ref": "df8574873db8e8cdc9f458e7f533c58419d048e99e2381e092ffb0a0315c4631",
+    "top": "6353ee0654aac73b9b421c5d044c853a62addec9e9c5db674d9d979dba465ac4"
+  },
+  "interrupted": false,
+  "mdp_sha256": "87d85764f496516b42df6e0f4945818e643dafe1a170edb2ac6d6a63039ee59b",
+  "ns_per_day": 18.617,
+  "nsteps_override": null,
+  "ntomp": 6,
+  "replica": 1,
+  "resumed_from_checkpoint": false,
+  "returncode": 0,
+  "seeds": {
+    "gen_seed": 731905,
+    "ld_seed": 1717860246
+  },
+  "stage": "nvt",
+  "started": "20261217T170126Z",
+  "success": true,
+  "thermostat_dof": {
+    "Protein": 11071.59,
+    "non-Protein": 70428.41
+  },
+  "wall_seconds": 464.7
+}

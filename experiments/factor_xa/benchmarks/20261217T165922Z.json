@@ -1,0 +1,48 @@
+{
+  "best_ntomp": 6,
+  "git": {
+    "branch": "dev",
+    "dirty": true,
+    "head": "52c3c7b598c2dd2ba3adcadd061621de3df8886e"
+  },
+  "gmx": "2025.4-conda_forge",
+  "hardware": {
+    "cpu_count": 10,
+    "hw.memsize": "17179869184",
+    "hw.perflevel0.physicalcpu": "6",
+    "hw.perflevel1.physicalcpu": "4",
+    "machdep.cpu.brand_string": "Apple M2 Pro",
+    "machine": "arm64",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.11.11"
+  },
+  "nsteps": 5000,
+  "replica_used_for_inputs": 1,
+  "results": [
+    {
+      "ns_per_day": 13.824,
+      "ntomp": 4,
+      "returncode": 0,
+      "wall_seconds": 63.6
+    },
+    {
+      "ns_per_day": 19.22,
+      "ntomp": 6,
+      "returncode": 0,
+      "wall_seconds": 46.3
+    },
+    {
+      "ns_per_day": 15.983,
+      "ntomp": 8,
+      "returncode": 0,
+      "wall_seconds": 54.8
+    },
+    {
+      "ns_per_day": 17.689,
+      "ntomp": 10,
+      "returncode": 0,
+      "wall_seconds": 48.5
+    }
+  ],
+  "stage": "nvt"
+}

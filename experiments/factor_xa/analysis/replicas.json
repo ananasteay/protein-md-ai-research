@@ -1,0 +1,299 @@
+{
+ "ca_site": [
+  {
+   "replica": "1",
+   "CN=6 fraction": "1.0",
+   "CN=5 frames": "0",
+   "ligand lost (>0.35 nm) in any frame": "False",
+   "frames beyond cut-off": "0",
+   "worst ligand": "GLN:75:O",
+   "its max distance (nm)": "0.279078871011734",
+   "mean ligand distance (nm)": "0.21989988386631013",
+   "waters in shell (mean)": "1.0",
+   "exchange (joined/left)": "0/0"
+  },
+  {
+   "replica": "2",
+   "CN=6 fraction": "0.999000499750125",
+   "CN=5 frames": "2",
+   "ligand lost (>0.35 nm) in any frame": "True",
+   "frames beyond cut-off": "1",
+   "worst ligand": "GLU:77:OE2",
+   "its max distance (nm)": "0.3892879784107208",
+   "mean ligand distance (nm)": "0.22049006223678588",
+   "waters in shell (mean)": "1.0",
+   "exchange (joined/left)": "0/0"
+  },
+  {
+   "replica": "3",
+   "CN=6 fraction": "1.0",
+   "CN=5 frames": "0",
+   "ligand lost (>0.35 nm) in any frame": "False",
+   "frames beyond cut-off": "0",
+   "worst ligand": "GLN:75:O",
+   "its max distance (nm)": "0.2993108928203583",
+   "mean ligand distance (nm)": "0.21977220773696898",
+   "waters in shell (mean)": "1.0",
+   "exchange (joined/left)": "0/0"
+  }
+ ],
+ "na_loop": [
+  {
+   "replica": 1.0,
+   "frames with any Na+ in contact": 0.0,
+   "ions ever in contact": 0.0,
+   "longest single-ion contact (ns)": 0.0,
+   "closest approach (nm)": 0.3740991950035095
+  },
+  {
+   "replica": 2.0,
+   "frames with any Na+ in contact": 0.0,
+   "ions ever in contact": 0.0,
+   "longest single-ion contact (ns)": 0.0,
+   "closest approach (nm)": 0.41367360949516296
+  },
+  {
+   "replica": 3.0,
+   "frames with any Na+ in contact": 0.0,
+   "ions ever in contact": 0.0,
+   "longest single-ion contact (ns)": 0.0,
+   "closest approach (nm)": 0.3631613254547119
+  }
+ ],
+ "pocket_mean": {
+  "S4 Y99-F174": {
+   "r01": 0.4943978488445282,
+   "r02": 0.5959537625312805,
+   "r03": 0.9632224440574646
+  },
+  "S4 Y99-W215": {
+   "r01": 0.34181544184684753,
+   "r02": 0.36870136857032776,
+   "r03": 0.3454495072364807
+  },
+  "S4 F174-W215": {
+   "r01": 0.41736942529678345,
+   "r02": 0.5159069895744324,
+   "r03": 0.6281822919845581
+  },
+  "triad H57-S195": {
+   "r01": 0.42117443680763245,
+   "r02": 0.42706605792045593,
+   "r03": 0.4638056755065918
+  },
+  "triad H57-D102": {
+   "r01": 0.28289350867271423,
+   "r02": 0.2836112380027771,
+   "r03": 0.28623124957084656
+  },
+  "S1 D189-S195": {
+   "r01": 1.198084831237793,
+   "r02": 1.0332283973693848,
+   "r03": 1.1678898334503174
+  },
+  "99-loop RMSD": {
+   "r01": 0.09476848691701889,
+   "r02": 0.09762561321258545,
+   "r03": 0.08813011646270752
+  }
+ },
+ "pocket_sd": {
+  "S4 Y99-F174": {
+   "r01": 0.12984341382980347,
+   "r02": 0.15218456089496613,
+   "r03": 0.2286089062690735
+  },
+  "S4 Y99-W215": {
+   "r01": 0.017866268754005432,
+   "r02": 0.058862730860710144,
+   "r03": 0.01995943672955036
+  },
+  "S4 F174-W215": {
+   "r01": 0.06893511861562729,
+   "r02": 0.14621908962726593,
+   "r03": 0.2392858862876892
+  },
+  "triad H57-S195": {
+   "r01": 0.05439165234565735,
+   "r02": 0.04314139857888222,
+   "r03": 0.06430360674858093
+  },
+  "triad H57-D102": {
+   "r01": 0.012347563169896603,
+   "r02": 0.011042158119380474,
+   "r03": 0.012370575219392776
+  },
+  "S1 D189-S195": {
+   "r01": 0.0866684764623642,
+   "r02": 0.05185511335730553,
+   "r03": 0.06483174860477448
+  },
+  "99-loop RMSD": {
+   "r01": 0.019617591053247452,
+   "r02": 0.020748009905219078,
+   "r03": 0.018816335126757622
+  }
+ },
+ "between_vs_within": {
+  "S4 Y99-F174": {
+   "within-replica halves (mean)": 0.28,
+   "between replicas (mean)": 1.17,
+   "between max": 1.756,
+   "ratio between/within": 4.177
+  },
+  "S4 Y99-W215": {
+   "within-replica halves (mean)": 0.153,
+   "between replicas (mean)": 0.459,
+   "between max": 0.688,
+   "ratio between/within": 2.99
+  },
+  "S4 F174-W215": {
+   "within-replica halves (mean)": 0.532,
+   "between replicas (mean)": 0.773,
+   "between max": 1.134,
+   "ratio between/within": 1.454
+  },
+  "triad H57-S195": {
+   "within-replica halves (mean)": 0.308,
+   "between replicas (mean)": 0.527,
+   "between max": 0.738,
+   "ratio between/within": 1.71
+  },
+  "triad H57-D102": {
+   "within-replica halves (mean)": 0.086,
+   "between replicas (mean)": 0.208,
+   "between max": 0.28,
+   "ratio between/within": 2.413
+  },
+  "S1 D189-S195": {
+   "within-replica halves (mean)": 0.454,
+   "between replicas (mean)": 1.103,
+   "between max": 1.654,
+   "ratio between/within": 2.428
+  },
+  "99-loop RMSD": {
+   "within-replica halves (mean)": 0.213,
+   "between replicas (mean)": 0.314,
+   "between max": 0.472,
+   "ratio between/within": 1.475
+  }
+ },
+ "mean_structure_rmsd_A": {
+  "1": {
+   "1": 0.0,
+   "2": 1.0,
+   "3": 0.85,
+   "EM": 0.92
+  },
+  "2": {
+   "1": 1.0,
+   "2": 0.0,
+   "3": 1.03,
+   "EM": 1.12
+  },
+  "3": {
+   "1": 0.85,
+   "2": 1.03,
+   "3": 0.0,
+   "EM": 0.97
+  },
+  "EM": {
+   "1": 0.92,
+   "2": 1.12,
+   "3": 0.97,
+   "EM": 0.0
+  }
+ },
+ "rmsf_corr": {
+  "between replicas": [
+   0.8159852772783576,
+   0.8061974672396058,
+   0.7437782217018425
+  ],
+  "between halves of one replica": [
+   0.940928553251349,
+   0.9007870177330781,
+   0.9091069527660036
+  ]
+ },
+ "rmsip": {
+  "r01 vs r02": 0.576,
+  "r01 vs r03": 0.643,
+  "r02 vs r03": 0.622,
+  "r01 first vs second half": 0.681,
+  "r02 first vs second half": 0.673,
+  "r03 first vs second half": 0.68
+ },
+ "rmsip_random": 0.07373555376803811,
+ "rmsip_convergence": {
+  "ends_ns": [
+   1,
+   2,
+   3,
+   4.5,
+   6,
+   7.5
+  ],
+  "r01": [
+   0.634,
+   0.736,
+   0.777,
+   0.902,
+   0.925,
+   0.96
+  ],
+  "r02": [
+   0.636,
+   0.767,
+   0.824,
+   0.924,
+   0.95,
+   0.977
+  ],
+  "r03": [
+   0.665,
+   0.781,
+   0.824,
+   0.869,
+   0.888,
+   0.988
+  ]
+ },
+ "tau_ps": {
+  "S4 Y99-F174": {
+   "r01": 860.0,
+   "r02": 647.0,
+   "r03": 294.0
+  },
+  "S4 Y99-W215": {
+   "r01": 11.0,
+   "r02": 192.0,
+   "r03": 15.0
+  },
+  "S4 F174-W215": {
+   "r01": 204.0,
+   "r02": 720.0,
+   "r03": 290.0
+  },
+  "triad H57-S195": {
+   "r01": 311.0,
+   "r02": 112.0,
+   "r03": 187.0
+  },
+  "triad H57-D102": {
+   "r01": 7.0,
+   "r02": 6.0,
+   "r03": 8.0
+  },
+  "S1 D189-S195": {
+   "r01": 545.0,
+   "r02": 553.0,
+   "r03": 357.0
+  },
+  "99-loop RMSD": {
+   "r01": 301.0,
+   "r02": 191.0,
+   "r03": 68.0
+  }
+ }
+}

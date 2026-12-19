@@ -1,0 +1,36 @@
+{
+  "checkpoint_sha256_at_start": null,
+  "git": {
+    "branch": null,
+    "dirty": null,
+    "head": null
+  },
+  "gmx": "2025.4-conda_forge",
+  "hardware": {
+    "cpu_count": 32,
+    "machine": "x86_64",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+    "python": "3.11.18"
+  },
+  "inputs": {
+    "coords": "f0546aac6b649bf0d6d4ba5a4e210e2f267e5ef13d8be6e5ad65edfbda384917",
+    "mdp": "c0cd08a98b090151644e136a1494b0a6cd0351dd637dfe53baee71b1faef92b7",
+    "top": "26041fd729fd58d881dffd7feee930de17c19401d96027fdaec6eeca5d32fe54"
+  },
+  "interrupted": false,
+  "mdp_sha256": "c0cd08a98b090151644e136a1494b0a6cd0351dd637dfe53baee71b1faef92b7",
+  "ns_per_day": null,
+  "nsteps_override": null,
+  "ntomp": 8,
+  "replica": null,
+  "resumed_from_checkpoint": false,
+  "returncode": 0,
+  "seeds": {},
+  "stage": "em",
+  "started": "20261218T143057Z",
+  "success": true,
+  "thermostat_dof": {
+    "rest": 81462.0
+  },
+  "wall_seconds": 1.7
+}

@@ -1,0 +1,42 @@
+{
+  "checkpoint_sha256_at_start": null,
+  "git": {
+    "branch": null,
+    "dirty": null,
+    "head": null
+  },
+  "gmx": "2025.4-conda_forge",
+  "hardware": {
+    "cpu_count": 32,
+    "machine": "x86_64",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+    "python": "3.11.18"
+  },
+  "inputs": {
+    "checkpoint": "66d32dd58d52c7dab5397d74f7bfc73be92aecec420aba0628c4a2935f462306",
+    "coords": "296711b3d9c20bec9d501c9fa0a9294c9eabf20f1856f432ad645e9c4bf622af",
+    "mdp": "21115c958254baa062743460d4ba1ac92ea495620d433a6d6520d46a45d03268",
+    "restraint_ref": "296711b3d9c20bec9d501c9fa0a9294c9eabf20f1856f432ad645e9c4bf622af",
+    "top": "6353ee0654aac73b9b421c5d044c853a62addec9e9c5db674d9d979dba465ac4"
+  },
+  "interrupted": false,
+  "mdp_sha256": "055b8de35c7e377d3d79776e99661c656c0dcc036c201d39dc3990c20fb3197d",
+  "ns_per_day": 908.959,
+  "nsteps_override": null,
+  "ntomp": 8,
+  "replica": 3,
+  "resumed_from_checkpoint": false,
+  "returncode": 0,
+  "seeds": {
+    "gen_seed": 918273,
+    "ld_seed": 591124894
+  },
+  "stage": "npt",
+  "started": "20261218T124417Z",
+  "success": true,
+  "thermostat_dof": {
+    "Protein": 11071.59,
+    "non-Protein": 70428.41
+  },
+  "wall_seconds": 10.4
+}

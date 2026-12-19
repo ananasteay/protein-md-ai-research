@@ -1,0 +1,13 @@
+{
+  "experiment": "factor_xa_md_v2",
+  "inputs": {
+    "configs/factor_xa/mdp/emin.mdp": "c0cd08a98b090151644e136a1494b0a6cd0351dd637dfe53baee71b1faef92b7",
+    "configs/factor_xa/mdp/ions.mdp": "58efd61d3c4a82f6faad12a93745140ee9c4b8cbb072589c4da1cd0a71763d6e",
+    "configs/factor_xa/mdp/md.mdp": "0e58d69e74816912600779bb578e9a890045d9bee548f3f2169d8a8b014e9ffe",
+    "configs/factor_xa/mdp/npt.mdp": "21115c958254baa062743460d4ba1ac92ea495620d433a6d6520d46a45d03268",
+    "configs/factor_xa/mdp/nvt.mdp": "c8173be168494fe3c160635ebcbcffbc1d529260d7d4d107c3f55812962679df",
+    "configs/factor_xa/specbond.dat": "476817b0803eb8d8e1fcdcd014f9d167c530fed0ba73dbbc032da6b3ca889f36",
+    "experiments/factor_xa/input/1fjs.pdb": "2e9b2c96d67394f76977aec339913d755f7919f7f73eb6125c0bfe2be8b34049"
+  },
+  "protocol_digest": "c0ec4679b5185216d5409266a1f505e98fbb3ca5af4c3b8e635bdf110c04844d"
+}

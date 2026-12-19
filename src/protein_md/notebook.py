@@ -5,6 +5,7 @@ import time
 from pathlib import Path
 
 import matplotlib.pyplot as plt
+import numpy as np
 
 from . import config
 from .generative import reference
@@ -63,6 +64,15 @@ def setup() -> dict:
           "(dirty)" if git["dirty"] else "")
     print({k: v for k, v in env["versions"].items() if v})
     return env
+
+
+def energy_hist(ax, series: dict, window: tuple[float, float] = (-120.0, 100.0), nbins: int = 44):
+    """Step histograms of potential energy on a fixed window, so that the high-energy tail of flow samples does not set the scale."""
+    bins = np.linspace(*window, nbins)
+    for name, (values, weights) in series.items():
+        ax.hist(values, bins=bins, weights=weights, density=True, histtype="step", label=name)
+    ax.set(xlabel="potential energy (kJ/mol)", ylabel="density", xlim=window)
+    ax.legend(fontsize=7)
 
 
 def describe_artifact(path: Path) -> dict:

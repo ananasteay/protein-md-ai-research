@@ -2,6 +2,9 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 .ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .venv/
 .env
 .DS_Store
@@ -30,7 +33,10 @@ __pycache__/
 !/references/md-intro-tutorial-main/tutorial.ipynb
 
 # machine-specific environment record, rewritten by `protein-md env`
-/experiments/factor_xa/environment.json
+/experiments/*/environment.json
+
+# local archive of superseded material
+/archive/
 
 # private planning notes
 /.private/

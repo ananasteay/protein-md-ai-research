@@ -18,7 +18,8 @@ Molecular dynamics, trajectory analysis, Boltzmann generators and conformer sele
   selection test did not reach its pre-set 10% gate at k = 3, 5 or 8 (best selector, mean gain over random 3.6%, 3.5%, 1.7%).
 
 These are method validations on small systems. No result here concerns equilibrium sampling of proteins, binding
-affinity, drug discovery or speed-up over MD. Docking (Stage C) has not been started. Details and limitations:
+affinity, drug discovery or speed-up over MD. Docking (Stage C) has not been started. A short summary of the completed work is in
+[`research/summary.md`](research/summary.md); the detailed results and limitations are in
 [`research/report.md`](research/report.md).
 
 ## Layout
@@ -29,7 +30,7 @@ affinity, drug discovery or speed-up over MD. Docking (Stage C) has not been sta
 | `notebooks/` | Executed notebooks `00`-`12`; the superseded disulfide-free v1 notebooks are in the git-ignored `archive/` |
 | `configs/` | Experiment and protocol configuration |
 | `experiments/` | Manifests, run records, small inputs, stored baselines, and the conformer-selection protocol, deviations and freeze record |
-| `research/` | `methodology/` (design and definitions) and `report.md` (results and limitations) |
+| `research/` | `methodology/` (design and definitions), `summary.md` (short summary of the completed work) and `report.md` (detailed results and limitations) |
 | `docs/` | `runbook.md`, Factor Xa preparation, topology correction, RunPod provenance and execution plan |
 | `tests/` | Science tests (`unittest`) |
 | `results/` | Generated trajectories, checkpoints and figures; git-ignored |
